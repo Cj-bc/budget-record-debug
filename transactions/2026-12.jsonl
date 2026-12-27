@@ -2,3 +2,4 @@
 {"v":1,"type":"expense","id":"01MATXTJ71DCZG90XBA9G7GV1S","transaction_date":"2026-12-27","amount":169508,"category_id":"01M5HTNTM0Y2VT1ZNS3DMXG6E6","memo":"","fund_id":"01M5HTNTKW99NEKW40PMJWYCZ7","recurring_item_id":null}
 {"v":1,"type":"expense","id":"01MATXTMHR27H7GTNJS9RQXA8V","transaction_date":"2026-12-27","amount":8629,"category_id":"01M5HTNTM0Y2VT1ZNS3DMXG6E6","memo":"","fund_id":"01M5HTNTKW99NEKW40PMJWYCZ7","recurring_item_id":null}
 {"v":1,"type":"expense","id":"01MATXTRAAWWBMK9GSRQDQG60S","transaction_date":"2026-12-27","amount":58,"category_id":"01M5HTNTM04Y3SBAJM0NM1YY75","memo":"","fund_id":"01M5HTNTKW99NEKW40PMJWYCZ7","recurring_item_id":null}
+{"v":1,"type":"expense","id":"01MATXTV89QQ22ZCKV9AHGMBY2","transaction_date":"2026-12-27","amount":188,"category_id":"01M5HTNTM04Y3SBAJM0NM1YY75","memo":"","fund_id":"01M5HTNTKW99NEKW40PMJWYCZ7","recurring_item_id":null}
