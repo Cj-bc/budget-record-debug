@@ -1,2 +1,3 @@
 {"v":1,"type":"expense","id":"01M8QEDC00BHP0QYATX4SAKX5S","transaction_date":"2026-12-25","amount":70000,"category_id":"01M5HTNTM01WEXBVDFJ5Q3MKFK","memo":"家賃","fund_id":"01M5HTNTM0TP9HSW5VWD2T2EAK","recurring_item_id":"01M5KCZYZF3P265GDJCH8PG7DA"}
 {"v":1,"type":"expense","id":"01MATXTJ71DCZG90XBA9G7GV1S","transaction_date":"2026-12-27","amount":169508,"category_id":"01M5HTNTM0Y2VT1ZNS3DMXG6E6","memo":"","fund_id":"01M5HTNTKW99NEKW40PMJWYCZ7","recurring_item_id":null}
+{"v":1,"type":"expense","id":"01MATXTMHR27H7GTNJS9RQXA8V","transaction_date":"2026-12-27","amount":8629,"category_id":"01M5HTNTM0Y2VT1ZNS3DMXG6E6","memo":"","fund_id":"01M5HTNTKW99NEKW40PMJWYCZ7","recurring_item_id":null}
